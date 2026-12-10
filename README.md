@@ -27,6 +27,6 @@ Statisk webbplats byggd för GitHub Pages. Ingen PHP, databas eller egen server 
 - För RESA-kunder ingår bokföringsdelen i redovisningssamarbetet. Fakturering som tillval är 99 kr/mån exkl. moms efter introduktionsperiod och separat godkännande.
 - Savrentos prenumerationspriser är **preliminära riktpriser**, inte köpbara abonnemang innan de lanserats. Lön och bokslut är under utveckling/verifiering. Programlicens för Bokslut är inte en utförd bokslutstjänst.
 - Källa för Savrentos planerade prisnivåer: `LudwigSaver/kontelio`, `backend/public/savrento/priser.html`. Kontrollera inför kommande prisändringar.
-- Kontrollera att telefonnummer `076-755 51 25` och e-post `info@resaconsulting.se` är aktuella.
+- Kontrollera att telefonnummer `072 447 62 18` och e-post `info@resaconsulting.se` är aktuella.
 - Kontaktknapparna använder e-postlänkar. Ingen formulärserver krävs.
 - Inga externa skript eller analyscookies har installerats.
